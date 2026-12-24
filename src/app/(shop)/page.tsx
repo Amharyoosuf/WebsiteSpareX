@@ -55,7 +55,8 @@ export default async function HomePage() {
       "@type": "Store",
       name: settings.shopName,
       url: SITE_URL,
-      image: `${SITE_URL}/placeholder.svg`,
+      logo: `${SITE_URL}/logo.png`,
+      image: `${SITE_URL}/logo.png`,
       description:
         "Online spare-parts shop in Sri Lanka — fan motors, capacitors, pump parts, electrical spares and more, delivered island-wide.",
       telephone: settings.phone1 || "+94783811311",
