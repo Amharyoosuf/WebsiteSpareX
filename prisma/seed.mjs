@@ -91,7 +91,7 @@ async function main() {
       shopAddress: "No. 123, Main Street, Colombo 11",
       phone1: "011 234 5678",
       phone2: "077 123 4567",
-      email: "hello@ceylonspares.lk",
+      email: "hello@ceylonspare.lk",
       bankName: "Commercial Bank",
       bankAccountName: "Ceylon Spares",
       bankAccountNumber: "8001234567",
